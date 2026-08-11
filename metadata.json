@@ -1,0 +1,6 @@
+{
+  "name": "Dushyant Classes",
+  "description": "Premium coaching institute website for Class 9th & 10th in Agra. Mathematics, Science, English, and Social Science by Dushyant Sikarwar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
